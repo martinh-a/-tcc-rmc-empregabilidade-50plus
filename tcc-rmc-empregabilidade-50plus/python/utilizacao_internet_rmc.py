@@ -1,0 +1,2 @@
+-- Arquivo: utilizacao_internet_rmc.py
+-- Conteúdo será inserido posteriormente.

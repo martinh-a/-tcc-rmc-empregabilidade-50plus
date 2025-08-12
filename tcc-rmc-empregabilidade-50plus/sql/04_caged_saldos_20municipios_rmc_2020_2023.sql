@@ -1,0 +1,2 @@
+-- Arquivo: 04_caged_saldos_20municipios_rmc_2020_2023.sql
+-- Conteúdo será inserido posteriormente.

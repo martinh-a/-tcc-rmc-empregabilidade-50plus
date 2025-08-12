@@ -1,0 +1,2 @@
+-- Arquivo: 05_caged_antigo_20municipios_rmc_2018_2023.sql
+-- Conteúdo será inserido posteriormente.
